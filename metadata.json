@@ -1,0 +1,9 @@
+{
+  "name": "NurtureBC Postpartum Care",
+  "description": "A Canada-first postpartum application connecting new parents with midwives and care teams in British Columbia, featuring AI-powered support and coordination.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
